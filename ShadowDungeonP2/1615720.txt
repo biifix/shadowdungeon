@@ -1,0 +1,32 @@
+ef37c23 - biifix, 24 minutes ago : fixed bug where nullexception when player dies
+6c3a315 - biifix, 43 minutes ago : comment added to generate Javadoc
+2e317ca - biifix, 3 hours ago : hositle enemy fire immediately
+5e3d20c - biifix, 3 hours ago : unlock door when all enemy killed
+5241f90 - biifix, 4 hours ago : earn coin per kill/ earn bonus coin for robot
+7aae952 - biifix, 5 hours ago : key dropped on keybulletkin death
+3c6c11a - biifix, 6 hours ago : added bullet enemy collision
+7ad5c99 - biifix, 7 hours ago : add projetile collision with table,basket,locked door
+2bef101 - biifix, 8 hours ago : projectile now collide with wall
+fe7dce3 - biifix, 9 hours ago : refined off_of_screen projectile logic
+34a94a7 - biifix, 10 hours ago : added marine immunitiy to river
+747bd6a - biifix, 10 hours ago : added enemy fire/movment
+d4d40ec - biifix, 26 hours ago : added store ui and its functions
+06a6197 - biifix, 28 hours ago : player can now shoot bullet
+2323d56 - biifix, 31 hours ago : added initialising weapon feature
+d612420 - biifix, 32 hours ago : added choose character feature
+bdda9b8 - biifix, 2 days ago : added new preproom ui
+579005a - biifix, 3 days ago : added superclass: enemy
+b238462 - biifix, 3 days ago : added superclass enemy
+d7a581a - biifix, 4 days ago : refactor shadowdungeon from p1 - added superclass: gameobject
+6108efa - biifix, 4 days ago : Convert ShadowDungeonP2 from embedded repo to regular directory; ignore IDE/build files
+82d4b83 - biifix, 4 days ago : refactor shadowdungeon from p1 - added superclass: gameobject
+7d3a827 - biifix, 4 days ago : Convert ShadowDungeonP2 from embedded repo to regular directory
+8dfeaa4 - biifix, 4 days ago : restarted
+642ca22 - biifix, 4 days ago : add README
+6fb3070 - biifix, 4 days ago : restarted
+001e269 - biifix, 4 days ago : restarted
+25a9d49 - biifix, 4 days ago : restarted
+37889ce - biifix, 4 days ago : added superclass: room
+0547cfd - biifix, 4 days ago : added shadowdungeon
+23141eb - biifix, 4 days ago : initial
+8523fe7 - hanjingc, 3 weeks ago : add README

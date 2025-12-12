@@ -1,0 +1,62 @@
+Index: src/GameObject.java
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+>public class GameObject {\n}\n
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/src/GameObject.java b/src/GameObject.java
+--- a/src/GameObject.java	(revision 6b1c69927f494a2cc3f402f767fd98e102a542a8)
++++ b/src/GameObject.java	(date 1760228299347)
+@@ -1,2 +1,10 @@
++import bagel.Image;
++import bagel.util.Point;
++
+ public class GameObject {
++    protected Point position;
++    protected Image image;
++
++
++
+ }
+Index: .idea/workspace.xml
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+><?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<project version=\"4\">\n  <component name=\"AutoImportSettings\">\n    <option name=\"autoReloadType\" value=\"SELECTIVE\" />\n  </component>\n  <component name=\"ChangeListManager\">\n    <list default=\"true\" id=\"aac33516-67e7-404d-95a1-89511304194a\" name=\"Changes\" comment=\"added superclass: room\">\n      <change beforePath=\"$PROJECT_DIR$/src/BattleRoom.java\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/src/BattleRoom.java\" afterDir=\"false\" />\n      <change beforePath=\"$PROJECT_DIR$/src/EndRoom.java\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/src/EndRoom.java\" afterDir=\"false\" />\n      <change beforePath=\"$PROJECT_DIR$/target/classes/BattleRoom.class\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/target/classes/BattleRoom.class\" afterDir=\"false\" />\n      <change beforePath=\"$PROJECT_DIR$/target/classes/EndRoom.class\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/target/classes/EndRoom.class\" afterDir=\"false\" />\n      <change beforePath=\"$PROJECT_DIR$/target/classes/ShadowDungeon.class\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/target/classes/ShadowDungeon.class\" afterDir=\"false\" />\n    </list>\n    <option name=\"SHOW_DIALOG\" value=\"false\" />\n    <option name=\"HIGHLIGHT_CONFLICTS\" value=\"true\" />\n    <option name=\"HIGHLIGHT_NON_ACTIVE_CHANGELIST\" value=\"false\" />\n    <option name=\"LAST_RESOLUTION\" value=\"IGNORE\" />\n  </component>\n  <component name=\"FileTemplateManagerImpl\">\n    <option name=\"RECENT_TEMPLATES\">\n      <list>\n        <option value=\"Class\" />\n      </list>\n    </option>\n  </component>\n  <component name=\"Git.Settings\">\n    <option name=\"RECENT_GIT_ROOT_PATH\" value=\"$PROJECT_DIR$\" />\n  </component>\n  <component name=\"GitHubPullRequestSearchHistory\"><![CDATA[{\n  \"lastFilter\": {\n    \"state\": \"OPEN\",\n    \"assignee\": \"biifix\"\n  }\n}]]></component>\n  <component name=\"GithubPullRequestsUISettings\"><![CDATA[{\n  \"selectedUrlAndAccountId\": {\n    \"url\": \"https://github.com/biifix/OOSDp2.git\",\n    \"accountId\": \"f3608011-a432-4652-930b-9c3078ab019b\"\n  }\n}]]></component>\n  <component name=\"ProjectColorInfo\">{\n  &quot;associatedIndex&quot;: 1\n}</component>\n  <component name=\"ProjectId\" id=\"33ubUVY2dYv4di8K8GVYhPLAfQH\" />\n  <component name=\"ProjectViewState\">\n    <option name=\"hideEmptyMiddlePackages\" value=\"true\" />\n    <option name=\"showLibraryContents\" value=\"true\" />\n  </component>\n  <component name=\"PropertiesComponent\"><![CDATA[{\n  \"keyToString\": {\n    \"ASKED_SHARE_PROJECT_CONFIGURATION_FILES\": \"true\",\n    \"Application.ShadowDungeon.executor\": \"Run\",\n    \"Application.Unnamed (1).executor\": \"Run\",\n    \"Application.Unnamed.executor\": \"Run\",\n    \"ModuleVcsDetector.initialDetectionPerformed\": \"true\",\n    \"RunOnceActivity.ShowReadmeOnStart\": \"true\",\n    \"RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252\": \"true\",\n    \"SHARE_PROJECT_CONFIGURATION_FILES\": \"true\",\n    \"git-widget-placeholder\": \"main\",\n    \"kotlin-language-version-configured\": \"true\",\n    \"last_opened_file_path\": \"/Users/hanjingc/Desktop/ShadowDungeonP2\",\n    \"project.structure.last.edited\": \"Project\",\n    \"project.structure.proportion\": \"0.0\",\n    \"project.structure.side.proportion\": \"0.2\"\n  }\n}]]></component>\n  <component name=\"RecentsManager\">\n    <key name=\"ExtractSuperBase.RECENT_KEYS\">\n      <recent name=\"\" />\n    </key>\n  </component>\n  <component name=\"RunManager\">\n    <configuration name=\"ShadowDungeon\" type=\"Application\" factoryName=\"Application\">\n      <option name=\"ALTERNATIVE_JRE_PATH\" value=\"corretto-17\" />\n      <option name=\"ALTERNATIVE_JRE_PATH_ENABLED\" value=\"true\" />\n      <option name=\"MAIN_CLASS_NAME\" value=\"ShadowDungeon\" />\n      <module name=\"DonkeyKong\" />\n      <method v=\"2\">\n        <option name=\"Make\" enabled=\"true\" />\n      </method>\n    </configuration>\n  </component>\n  <component name=\"TaskManager\">\n    <task active=\"true\" id=\"Default\" summary=\"Default task\">\n      <changelist id=\"aac33516-67e7-404d-95a1-89511304194a\" name=\"Changes\" comment=\"\" />\n      <created>1760169919272</created>\n      <option name=\"number\" value=\"Default\" />\n      <option name=\"presentableId\" value=\"Default\" />\n      <updated>1760169919272</updated>\n    </task>\n    <task id=\"LOCAL-00001\" summary=\"initial\">\n      <option name=\"closed\" value=\"true\" />\n      <created>1760183956615</created>\n      <option name=\"number\" value=\"00001\" />\n      <option name=\"presentableId\" value=\"LOCAL-00001\" />\n      <option name=\"project\" value=\"LOCAL\" />\n      <updated>1760183956615</updated>\n    </task>\n    <task id=\"LOCAL-00002\" summary=\"added superclass: room\">\n      <option name=\"closed\" value=\"true\" />\n      <created>1760185198544</created>\n      <option name=\"number\" value=\"00002\" />\n      <option name=\"presentableId\" value=\"LOCAL-00002\" />\n      <option name=\"project\" value=\"LOCAL\" />\n      <updated>1760185198544</updated>\n    </task>\n    <option name=\"localTasksCounter\" value=\"3\" />\n    <servers />\n  </component>\n  <component name=\"VcsManagerConfiguration\">\n    <MESSAGE value=\"initial\" />\n    <MESSAGE value=\"added superclass: room\" />\n    <option name=\"LAST_COMMIT_MESSAGE\" value=\"added superclass: room\" />\n  </component>\n</project>
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/.idea/workspace.xml b/.idea/workspace.xml
+--- a/.idea/workspace.xml	(revision 6b1c69927f494a2cc3f402f767fd98e102a542a8)
++++ b/.idea/workspace.xml	(date 1760228299479)
+@@ -5,11 +5,8 @@
+   </component>
+   <component name="ChangeListManager">
+     <list default="true" id="aac33516-67e7-404d-95a1-89511304194a" name="Changes" comment="added superclass: room">
+-      <change beforePath="$PROJECT_DIR$/src/BattleRoom.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/BattleRoom.java" afterDir="false" />
+-      <change beforePath="$PROJECT_DIR$/src/EndRoom.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/EndRoom.java" afterDir="false" />
+-      <change beforePath="$PROJECT_DIR$/target/classes/BattleRoom.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/BattleRoom.class" afterDir="false" />
+-      <change beforePath="$PROJECT_DIR$/target/classes/EndRoom.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/EndRoom.class" afterDir="false" />
+-      <change beforePath="$PROJECT_DIR$/target/classes/ShadowDungeon.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/ShadowDungeon.class" afterDir="false" />
++      <change beforePath="$PROJECT_DIR$/src/GameObject.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/GameObject.java" afterDir="false" />
++      <change beforePath="$PROJECT_DIR$/target/classes/GameObject.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/GameObject.class" afterDir="false" />
+     </list>
+     <option name="SHOW_DIALOG" value="false" />
+     <option name="HIGHLIGHT_CONFLICTS" value="true" />
+@@ -104,7 +101,15 @@
+       <option name="project" value="LOCAL" />
+       <updated>1760185198544</updated>
+     </task>
+-    <option name="localTasksCounter" value="3" />
++    <task id="LOCAL-00003" summary="added superclass: room">
++      <option name="closed" value="true" />
++      <created>1760185543550</created>
++      <option name="number" value="00003" />
++      <option name="presentableId" value="LOCAL-00003" />
++      <option name="project" value="LOCAL" />
++      <updated>1760185543550</updated>
++    </task>
++    <option name="localTasksCounter" value="4" />
+     <servers />
+   </component>
+   <component name="VcsManagerConfiguration">
